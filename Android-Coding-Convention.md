@@ -1,5 +1,7 @@
 # 패키지
 ### 소문자 (한 단어)
+    ex) core
+    ex) data
     ex) feature
     ex) home
 
