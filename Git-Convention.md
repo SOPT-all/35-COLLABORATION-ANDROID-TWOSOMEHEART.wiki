@@ -22,9 +22,9 @@
 * `merge #IssueNumber -> develop`
   * 2명 이상의 approve 시 merge가 가능합니다
 # Branch
-- **`main`**
-- **`develop`**
-- **`Type/#IssueNumber-작업 내용`**
+- `main`
+- `develop`
+- `Type/#IssueNumber-작업 내용`
 # Type
 - **[feature]** : 기능 구현
 - **[add]** : 새 파일 생성
