@@ -19,7 +19,8 @@
   * ex) feature/#2: 홈 뷰 구현
   * ex) feature/#3: 홈 api 연결
 ### 5. Merge 하기
-* 2명 이상의 approve 시 merge가 가능합니다
+* `merge #IssueNumber -> develop`
+  * 2명 이상의 approve 시 merge가 가능합니다
 # Branch
 - **`main`**
 - **`develop`**
