@@ -15,8 +15,8 @@
 
 📂 TwoSomeHeart  
 ┣ 📂 core  
+┃ ┣ 📂 extension  
 ┃ ┣ 📂 util  
-┃ ┣ 📂 view  
 ┣ 📂 data  
 ┃ ┣ 📂 dto  
 ┃ ┃ ┣ 📂 request  
