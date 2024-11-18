@@ -18,6 +18,7 @@
   * ex) setting/#1: 디자인 시스템 폰트 정의
   * ex) feature/#2: 홈 뷰 구현
   * ex) feature/#3: 홈 api 연결
+  * PR 올릴때에는 project 연결 X -> 칸반보드에 이슈/PR 총 두 번 올라가게 되므로 이슈 템플릿에서만 project 연결
 ### 5. Merge 하기
 * `merge #IssueNumber -> develop`
   * 2명 이상의 approve 시 merge가 가능합니다
