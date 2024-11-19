@@ -19,14 +19,15 @@
 # resource 파일
 ### 스네이크 케이스
     strings
-        view_내용 설명
-        <string name="home_my_home">우리집</string>
+        (view_)내용 설명
+        <string name="my_home">우리집</string> -> 여러 화면에서 사용될 때
+        <string name="home_my_home">우리집</string> -> 한 화면에서 사용될 때
 
     drawable
-        type_내용 설명
+        type_(view_)내용 설명
         ex) ic_arrow_right.xml
-        ex) img_user_profile.png
-
+        ex) img_user_profile.png -> 여러 화면에서 사용될 때
+        ex) img_home_user_profile.png -> 한 화면에서 사용될 때
 ***
 
 
